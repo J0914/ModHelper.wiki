@@ -18,7 +18,8 @@ This app uses the following api routes to dynamically update the page with curre
 ## Weeks
 
 - A registered user can view all weeks associated with the mod they've selected. They can create a new week, edit a week, and delete a week.
-  - GET `/api/mods/modId`
+  - GET ALL FOR MOD `/api/mods/modId`
+  - GET SINGLE `/api/weeks/weekId`
   - POST `/api/weeks`
   - PATCH `/api/weeks/weekId`
   - DELETE `/api/weeks/weekId`
@@ -26,7 +27,8 @@ This app uses the following api routes to dynamically update the page with curre
 ## Days
 
 - A registered user can view all days associated with the week they've selected as well as any links associated with that day. They can also add new days, edit a day, or delete a day. 
-  - GET `/api/mods/weeks/weekId`
+  - GET ALL FOR WEEK `/api/mods/weeks/weekId`
+  - GET SINGLE `/api/days/dayId`
   - POST `/api/days`
   - PATCH `/api/days/dayId`
   - DELETE `/api/days/dayId`
@@ -43,6 +45,7 @@ This app uses the following api routes to dynamically update the page with curre
   - GET MOD PROJECTS `/api/mods/modId`
   - GET WEEK PROJECTS `/api/weeks/weekId`
   - GET DAY PROJECTS `/api/days/dayId`
+  - GET SINGLE `/api/projects/projectId`
   - POST `/api/projects`
   - PATCH `/api/projects/projectId`
   - DELETE `/api/projects/projectId`
